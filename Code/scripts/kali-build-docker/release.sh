@@ -26,7 +26,7 @@ as a GitHub release: compressed (.img.bz2), split into parts when over
 GitHub's 2 GiB file limit, with each image's .info file and SHA256SUMS. The
 release tag points at the commit the images were built from.
 
-  --tag TAG           Release tag to create, e.g. kali-2026.2-uconsole-1
+  --tag TAG           Release tag to create, e.g. kali-2026.3-uconsole-1
   --title TEXT        Release title (default: "uConsole CM4 Kali Linux TAG")
   --notes-file FILE   Release notes (default: generated, with join, check
                       and flash instructions)

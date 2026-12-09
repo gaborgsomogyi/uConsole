@@ -15,8 +15,8 @@ set -euo pipefail
 # get committed.
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]:-$0}")" && pwd)"
 
-IMG_URL="https://kali.download/arm-images/kali-2026.2/kali-linux-2026.2-raspberry-pi-arm64.img.xz"
-IMG_SHA256="795495b65b31e567613304cdfcccf67e0e1e5d018a006fdee00a5b5d2d49d72c"
+IMG_URL="https://kali.download/arm-images/kali-2026.3/kali-linux-2026.3-raspberry-pi-arm64.img.xz"
+IMG_SHA256="85906ae2758c9cc969553579161ff80bbac1130701b24bc375e6100b73ee4843"
 WORKDIR="$SCRIPT_DIR/kali-build-work"
 WITH_4G=0
 FORCE=0
