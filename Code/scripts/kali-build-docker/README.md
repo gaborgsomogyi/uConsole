@@ -84,8 +84,11 @@ release.cmd --tag kali-2026.3-uconsole-1             # create a draft release
   images built with uncommitted changes, images from different commits, and
   a commit that isn't pushed to GitHub yet.
 - **GitHub's 2 GiB file limit.** An `.img.bz2` over 2 GiB is uploaded in
-  2000 MiB parts (`.part-aa`, `.part-ab`, ...). The generated release notes
-  show how to join them, check them against `SHA256SUMS` and flash them.
+  2000 MiB parts numbered `.001`, `.002`, ... On Windows, 7-Zip opens the
+  `.001` file and extracts the `.img` from all parts in one go; on Linux
+  `cat` joins them. `SHA256SUMS` holds the checksum of each `.img`. The
+  generated release notes give the steps for Windows and for Linux, and the
+  microSD card size the image needs.
 - **Needs** the GitHub CLI (`gh`), logged in with `gh auth login`, and
   Docker for compressing and splitting. The parts and notes go to
   `release/<tag>/` in the workdir and can be deleted after uploading.
